@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aqi-analysis-suite"
+version = "0.1.0"
+description = "Cross-platform AQI Data Analysis desktop application in Python 3.14"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "requests",
+]
+
+[project.scripts]
+aqi-analysis-suite = "aqi_suite.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["aqi_suite*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
