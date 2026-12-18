@@ -1,0 +1,7 @@
+timestamp,station,pm25,pm10,aqi
+2026-12-15T00:00:00Z,Coimbatore-North,34.2,61.0,92
+2026-12-15T01:00:00Z,Coimbatore-North,38.5,68.4,104
+2026-12-15T02:00:00Z,Coimbatore-North,41.0,72.1,111
+2026-12-15T03:00:00Z,Coimbatore-North,36.8,64.5,99
+2026-12-15T04:00:00Z,Coimbatore-North,145.0,210.0,285
+2026-12-15T05:00:00Z,Coimbatore-North,35.1,62.3,95
